@@ -1,8 +1,6 @@
 # Hi, I’m Inkwon.
 
-**게임을 설계하고, AI로 가능성을 넓힙니다.**
-
-게임디자이너 김인권 — 게임 엔진부터 AI 도구까지, 만들고 오픈소스로 나눕니다.
+**게임 엔진과 개발 도구를 만들고, 직접 구현한 코드를 오픈소스로 공개합니다.**
 
 ### Game engines
 
@@ -12,14 +10,6 @@
 
 직접 구현한 엔진 코드와 도구를 공개합니다. 원작 게임 데이터·그래픽·음악은 포함하지 않으며, 원작 권리자와는 관계없는 비공식 프로젝트입니다.
 [영걸전 연구 문서](https://github.com/ingunbi/yeonggeoljeon-engine/tree/main/research) · [Portolan 기여 안내](https://github.com/ingunbi/portolan-source/blob/main/CONTRIBUTING.md)
-
-### Games at work
-
-- **[웹젠](https://company.webzen.com/ko) · 구 NHN게임스** — [C9](https://steamcommunity.com/app/212390/) 개발 참여 (2008.02–2012.02).
-- **[IMC게임즈](https://www.imc.co.kr/)** — [트리 오브 세이비어](https://store.steampowered.com/app/372000/) R1 초기 개발 참여 (2012.02–2013.03).
-- **[36리터스](https://www.36litters.com/ko/)** — 기업부설연구소 겸임연구소장 (2024.06–현재). 회사 게임은 [Corrupted](https://store.steampowered.com/app/2007770/) (얼리 액세스), [풋볼로그](https://www.36litters.com/ko/games.html#footballrogue) (개발 중).
-
-[그렙게임즈](https://www.gamejob.co.kr/Company/Detail?M=29208655)에서는 2019년 2월부터 2024년 5월까지 기술자문위원(위촉)으로 기술 자문을 맡았습니다.
 
 ### Tools
 
@@ -37,16 +27,19 @@
 
 [Unity 클리커 학습 예제](https://github.com/ingunbi/Unity_ClickerGame_Tutorial)도 공개하고 있습니다.
 
+### Selected experience
+
+- **[웹젠](https://company.webzen.com/ko) · 구 NHN게임스** — [C9](https://steamcommunity.com/app/212390/) 개발 참여.
+- **[IMC게임즈](https://www.imc.co.kr/)** — [트리 오브 세이비어](https://store.steampowered.com/app/372000/) R1 초기 개발 참여.
+- **[36리터스](https://www.36litters.com/ko/)** — 기업부설연구소 겸임연구소장. 회사 게임은 [Corrupted](https://store.steampowered.com/app/2007770/) (얼리 액세스), [풋볼로그](https://www.36litters.com/ko/games.html#footballrogue) (개발 중).
+
+[그렙게임즈](https://www.gamejob.co.kr/Company/Detail?M=29208655) 기술자문위원(위촉)으로 기술 자문을 맡았습니다.
+
 ### Around here
 
 게임 규칙과 플레이 감각, 읽을 수 있는 코드, 직접 실행해 볼 수 있는 도구를 좋아합니다.
 주로 **Swift · Python · JavaScript / TypeScript**를 쓰고, Unity와 Unreal Engine을 가르칩니다.
 
-**자격·인증**
-
-- Unreal Authorized Instructor · 2024.04
-- Unity Certified Instructor · 2023.09.11
-- 평생교육사 2급 · 2024.09.06
-- 정보처리산업기사 · 2009.06.01
+강사 인증 · **Unity Certified Instructor** · **Unreal Authorized Instructor**
 
 [만든 것과 개발 경력](https://kiminkwon.com/dev/) · [개발 로그](https://kiminkwon.com/dev_log/) · [아트 작업](https://kiminkwon.com/) · [IceCubeLab](https://www.icecubelab.com/)
