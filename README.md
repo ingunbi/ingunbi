@@ -2,6 +2,8 @@
 
 **게임 엔진과 개발 도구를 만들고, 직접 구현한 코드를 오픈소스로 공개합니다.**
 
+[서비스 인덱스](https://index.icecubelab.com/) · [개발일지](https://kiminkwon.com/dev_log/) · [개발 포트폴리오](https://kiminkwon.com/dev/) · [IceCubeLab](https://www.icecubelab.com/)
+
 ### Game engines
 
 - **[영걸전 자체 엔진](https://github.com/ingunbi/yeonggeoljeon-engine)** — 자료 해독부터 전투 규칙·AI·캠페인 실행기까지 만드는 SRPG 연구 엔진. `Swift` `AppKit` `Python`
@@ -17,15 +19,22 @@
 - **[Snowflake](https://github.com/ingunbi/snowflake-source)** — 로컬 AI 채팅과 PDF OCR/RAG, 작업공간 파일 도구, 이미지 스튜디오. `Python` `JavaScript` `MIT`
 - **[Prop Foundry](https://github.com/ingunbi/prop-foundry-source)** — Blender 작업을 여러 기기에 분배하고 에셋을 검수·버전 관리하는 제작 도구. `Python` `Blender` `MIT`
 
-### Small games
+### Live services and demos
 
-최근 개인 작업으로 만든 브라우저 게임들입니다. 세 게임 모두 MIT 소스를 공개합니다.
+- **[지원사업 레이더](https://gov-grants.pages.dev/)** — 기업 지원 공고를 분야와 마감일로 찾는 서비스. [소스](https://github.com/ingunbi/gov-grants) · [아트레이더](https://art-radar.pages.dev/) · [게임·XR 지원사업](https://grant-game-xr.pages.dev/)
+- **[Rebalance Kit](https://ingunbi.github.io/rebalancing-tool/)** — 목표 비중에 맞춰 자산 배분을 살펴보는 오픈소스 도구. [가상 계좌 데모](https://ingunbi.github.io/rebalancing-tool/demo.html) · [소스](https://github.com/ingunbi/rebalancing-tool)
+- **[포포리게임](https://popori.ingunbi.workers.dev/)** — 바로 실행할 수 있는 브라우저 게임 모음.
+  - Circuit Bloom · 회로를 연결해 꽃을 피우는 퍼즐. [플레이](https://popori.ingunbi.workers.dev/games/circuit-bloom/) · [소스](https://github.com/ingunbi/circuit-bloom)
+  - Petal Blocks · 8×8 보드에 조각을 배치하는 퍼즐. [플레이](https://popori.ingunbi.workers.dev/games/petal-blocks/) · [소스](https://github.com/ingunbi/petal-blocks)
+  - Orbit Switch · 두 궤도를 오가는 원버튼 아케이드. [플레이](https://popori.ingunbi.workers.dev/games/orbit-switch/) · [소스](https://github.com/ingunbi/orbit-switch)
 
-- **[Circuit Bloom](https://github.com/ingunbi/circuit-bloom)** — 회로를 돌려 꽃을 피우는 퍼즐. 시드 기반 생성과 일일 도전.
-- **[Petal Blocks](https://github.com/ingunbi/petal-blocks)** — 8×8 보드에 조각을 놓고 줄을 채우는 블록 퍼즐.
-- **[Orbit Switch](https://github.com/ingunbi/orbit-switch)** — 두 궤도를 오가며 피하고 모으는 원버튼 아케이드.
+### Game development education
 
-[Unity 클리커 학습 예제](https://github.com/ingunbi/Unity_ClickerGame_Tutorial)도 공개하고 있습니다.
+- **[VR 가상현실 콘텐츠 제작 · 작품실](https://ingunbi.github.io/vr-content-studio-samples/)** — 다섯 작품의 브라우저 체험과 Unreal Engine 실습 자료. [프로젝트](https://github.com/ingunbi/vr-content-studio-samples)
+- **[스마트 콘텐츠 제작실](https://github.com/ingunbi/smart-content-studio)** — 여섯 작품의 Unreal Engine 편집 프로젝트와 Windows 실행본.
+- **[바이브 코딩으로 만드는 첫 게임](https://github.com/ingunbi/vibe-coding-first-game)** — Godot 실습 프로젝트와 Blender·Python 제작 도구.
+
+[아이스큐브랩 원격평생교육원](https://edu.icecubelab.com/) · [도서와 실습 자료](https://book.icecubelab.com/) · [Unity 클리커 예제](https://github.com/ingunbi/Unity_ClickerGame_Tutorial)
 
 ### Selected experience
 
@@ -42,4 +51,4 @@
 
 강사 인증 · **Unity Certified Instructor** · **Unreal Authorized Instructor**
 
-[만든 것과 개발 경력](https://kiminkwon.com/dev/) · [개발 로그](https://kiminkwon.com/dev_log/) · [아트 작업](https://kiminkwon.com/) · [IceCubeLab](https://www.icecubelab.com/)
+[아트 작업](https://kiminkwon.com/)
