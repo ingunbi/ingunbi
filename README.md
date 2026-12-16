@@ -2,7 +2,7 @@
 
 **게임 엔진과 개발 도구를 만들고, 직접 구현한 코드를 오픈소스로 공개합니다.**
 
-[서비스 인덱스](https://index.icecubelab.com/) · [개발일지](https://kiminkwon.com/dev_log/) · [개발 포트폴리오](https://kiminkwon.com/dev/) · [IceCubeLab](https://www.icecubelab.com/)
+[개발일지](https://kiminkwon.com/dev_log/) · [개발 포트폴리오](https://kiminkwon.com/dev/) · [IceCubeLab](https://www.icecubelab.com/)
 
 ### Game engines
 
